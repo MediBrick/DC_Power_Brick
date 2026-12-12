@@ -3,15 +3,15 @@
     "GenerationSoftware": {
       "Vendor": "KiCad",
       "Application": "Pcbnew",
-      "Version": "9.0.7-9.0.7~ubuntu22.04.1"
+      "Version": "9.0.8-9.0.8~ubuntu22.04.1"
     },
-    "CreationDate": "2026-02-07T19:05:42-07:00"
+    "CreationDate": "2026-04-04T10:33:28-07:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
       "Name": "Power_Brick",
       "GUID": "506f7765-725f-4427-9269-636b2e6b6963",
-      "Revision": "1.1"
+      "Revision": "1.2"
     },
     "Size": {
       "X": 70.05,
